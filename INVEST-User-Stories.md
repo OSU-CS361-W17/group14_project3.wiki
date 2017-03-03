@@ -23,7 +23,7 @@
 
    -The model can then check this boolean before returning scan results.
 
-*As a user I would like to be able to update the back-end game state using the front-end website.
+* As a user I would like to be able to update the back-end game state using the front-end website.
 
    -Implement the necessary functions in the given main file.
 
