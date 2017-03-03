@@ -23,4 +23,12 @@
 
    -The model can then check this boolean before returning scan results.
 
+*As a user I would like to be able to update the back-end game state using the front-end website.
+
+   -Implement the necessary functions in the given main file.
+
+   -It seems that maintaining a game object throughout the main file will be necessary? Otherwise, how will the back-end state be saved? Does this conflict with the front-end being stateless?
+  
+   -New tests will have to be implemented for the relevant methods created in the game class for proper test coverage.
+
 
